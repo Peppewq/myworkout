@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MyWorkout privacy policy</title>
+    <meta name="description" content="How the MyWorkout Android app handles data.">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+    <header>
+        <img src="icon.svg" alt="">
+        <div>
+            <h1>Privacy policy</h1>
+            <p class="subtitle">MyWorkout · Last updated: January 1, 2027</p>
+        </div>
+    </header>
+
+    <p>MyWorkout ("the app") is an Android app for logging workouts. This policy explains what data the app handles and where it goes.</p>
+
+    <h2>Data stored on your phone</h2>
+    <p>The app stores what you enter: workouts and their results, notes, goals and achievements, body weight measurements, and your own exercises, descriptions, links and exercise photos. It also stores your settings and, if you link Google Drive, the email address of the linked Google account and the result of the last backup.</p>
+    <p>When you choose a photo for an exercise, the app saves its own copy of it. It can only read the photos you pick, not the rest of your gallery.</p>
+    <p>This data is saved in the app's private storage on your phone. The app has no server, and the developer cannot see your data. The data leaves your phone only through the two kinds of backup described below.</p>
+
+    <h2>Google Drive backup (optional)</h2>
+    <p>If you choose to link Google Drive, the app asks Google for two permissions:</p>
+    <ul>
+        <li><code>https://www.googleapis.com/auth/drive.file</code>, to save, list, download and delete its own backup files in your Drive. This permission does not give access to the other files in your Drive. It is shared with MyList, another app by the same developer, so it technically covers the files created by both apps. MyWorkout only looks for and uses its own backup folder.</li>
+        <li><code>email</code>, to read the email address of the account you chose. The app shows it in the settings and uses it to connect to the right account for automatic backups. It is not sent to the developer.</li>
+    </ul>
+    <p>The app creates a folder called <code>MyWorkout App Backups</code> in your Drive. A few minutes after you change your data, or when you tap "Back up now", it saves there a <code>.zip</code> file with a copy of the app's database and your exercise photos. It keeps the 3 most recent copies and deletes the older ones. It downloads a copy only when you choose to restore it.</p>
+    <p>These files are stored in your Google account and are subject to Google's own terms and privacy policy.</p>
+
+    <h2>Android backup</h2>
+    <p>If backup is turned on in your phone's settings, Android may include the app's database, exercise photos and settings in the phone's backup to your Google account, and copy them when you move to a new phone. This is done by Android, not by the app, and you can turn it off in your phone's settings.</p>
+
+    <h2>Links to other sites</h2>
+    <p>Exercises can contain links to videos and web pages, for example on YouTube. They open outside the app, and only when you tap them. Those sites have their own privacy policies.</p>
+
+    <h2>What the app does not do</h2>
+    <ul>
+        <li>It does not collect analytics, usage statistics or crash reports.</li>
+        <li>It does not show ads and contains no advertising or tracking libraries.</li>
+        <li>It does not read your contacts, your Gmail messages or your location.</li>
+        <li>It does not sell your data or share it with anyone.</li>
+    </ul>
+
+    <h2>Google API services</h2>
+    <p>The app's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h2>Deleting your data</h2>
+    <ul>
+        <li><strong>On the phone:</strong> uninstalling the app deletes the data it stores there.</li>
+        <li><strong>In Google Drive:</strong> backup files stay there until you delete them. You can delete the <code>MyWorkout App Backups</code> folder at any time.</li>
+        <li><strong>Access to your Google account:</strong> tap "Unlink" in the app's settings, or remove the app's access from your Google account settings. Unlinking also removes the saved email address from the app. It does not delete the backup files.</li>
+    </ul>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, the updated version will be published on this page with a new date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="mailto:forumando@gmail.com">forumando@gmail.com</a></p>
+
+    <footer>
+        <a href="index.html">MyWorkout home</a>
+    </footer>
+</main>
+</body>
+</html>
